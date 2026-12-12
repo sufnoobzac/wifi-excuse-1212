@@ -1,138 +1,186 @@
 # Wi-Fi excuse candidates
 
-Metric: the published judge order. C1 one funny English line, the router's own excuse for dropping the connection. C2 funniest on first read, sharp twist. C3 sounds like the router, one concrete detail. C4 quotable out loud. C5 original, not a stock excuse. The first difference decides unless a later one differs by much more. Length is not a score. Comparisons below are inferred from that order, not from a live judge call.
+One English line, spoken by the router, giving its excuse for dropping the connection. ASCII, no trailing newline, 200 characters max. Halal: no gambling, betting, price talk, trading, crypto, astrology, riba, alcohol, and no mocking religion.
 
-Halal: no gambling, betting, price prediction, trading, crypto, astrology, riba, alcohol, religion mockery, crude jokes, or personal attacks. Every draft below stays inside that.
+Judge order: C1 one funny English excuse in the router's voice, C2 funniest on first read with a sharp twist, C3 sounds like the router and names one concrete detail, C4 quotable out loud, C5 original rather than a stock excuse. The first criterion that differs decides, unless a later one differs by much more.
 
 ## Details a line can own
 
-One detail each, not a list: neighbour's microwave, a three-minute popcorn cycle, 5 GHz dying at a wall, a device count, a bathroom scale on the client list, a baby monitor, a doorbell camera, the guest network, a DHCP lease, the WPS button, a firmware update from 2019, a bar stuck at 99 percent, an amber internet LED, a smart bulb update, channel 6, the admin page at 192.168.1.1, a printer, a NAT slot, a mesh node, a short antenna, an SSID, a thermostat, an electric toothbrush, one signal bar, QoS.
+- Neighbour's microwave, three minutes, popcorn
+- One real signal bar, the other bars as a favor
+- Fourteen devices, the doorbell
+- Fridge on the strong signal, milk
+- Firmware stuck at ninety nine percent
+- The WPS button
+- Amber light, blamed on the cable
+- Printer DHCP lease
+- 5 gigahertz dropped, 2.4 left to the microwave
+- Four bars told to the phone
+- One antenna, the phone on the charger
+- Guest password written on the fridge
+- Doorbell ring versus a buffering film
+- Amber WAN light
+- Antenna turned toward dinner
+- Update bar that moves
+- Channel eleven opened for corn
 
 ## Drafts
 
-1. The neighbour's microwave asked for three minutes, and I said yes, because popcorn has a deadline and you do not.
-2. The neighbour's microwave asked for three minutes, and I said yes, because popcorn has a timer and you do not.
-3. The neighbour's microwave asked for three minutes, so I dropped you, because popcorn has a deadline and you do not.
-4. The neighbour's microwave asked me for three minutes, and I said yes, because popcorn has a deadline and you do not.
-5. The neighbour's microwave asked for three minutes, and I said yes, because popcorn has a deadline and you don't.
-6. I dropped you when the sixteenth device was a bathroom scale.
-7. I dropped the whole house when the device count reached an electric toothbrush.
-8. I counted the clients, the sixteenth name was a bathroom scale, and I dropped the network out of embarrassment.
-9. I dropped you because the baby monitor outranks you and it does not even have a browser.
-10. I am still on the two-minute firmware update from 2019, so you are dropped until it finishes, which it will not.
-11. I dropped you to finish a firmware update that has been stuck at 99 percent since the last World Cup.
-12. I dropped you at the kitchen doorway because 5 GHz will not go through that wall, and neither will I.
-13. I moved you to the guest network without asking, because guests know when to leave.
-14. Fourteen phones asked at once, so I answered the doorbell camera, the only one of you with a job.
-15. I renewed your DHCP lease and then immediately regretted the commitment.
-16. Somebody held my WPS button, I assumed it was a burglar, and I dropped everyone to be safe.
-17. I dropped you so the smart bulb could finish an update it has been failing since Tuesday.
-18. My internet light blinked twice, which means I am thinking, and the thought was no.
-19. The admin page at 192.168.1.1 has been open since Thursday, so I dropped you to keep that tab company.
-20. I saw twenty devices, lost count at the robot vacuum, and dropped the network rather than finish the list.
-21. I changed the channel to hide from the microwave, then hid so well that I hid from you too.
-22. The power light is green and the internet light quit, so I am only half a router until dinner.
-23. The mesh node in the hallway fell asleep, and I am not crossing the hall to wake it for one more episode.
-24. I dropped you at one bar by the bathroom, because one bar is a hint and you were not taking it.
-25. Firmware asked for a reboot in the middle of your film, and I agreed faster than I am proud of.
-26. I leased you an address for one day, the day ended, and I did not like you enough to renew it.
-27. NAT ran out of slots, and I gave the last one to the thermostat because it never streams.
-28. I put your phone on 2.4 GHz with the microwave and called that a fair fight you were going to lose.
+L01. The neighbour's microwave asked for three minutes, and I said yes, because popcorn has a deadline and your video does not.
 
-## Cuts before the table
+L02. The neighbour's microwave asked for three minutes, and I said yes, because popcorn has a deadline and you do not.
 
-None fail C1, length, or the halal rule. Line 2 is the pre-revision wording of line 1. Lines 3, 4, and 5 are one-change variants used in the hillclimb. Line 13 leans on an aphorism, so it stays in the pool and loses on C5. Line 21 says the same hide twice. Line 25 is close to a reboot joke, saved only by the shame in the last clause. Line 28 is a stock fight metaphor.
+L03. The neighbour's microwave asked for three minutes, and I said yes. Popcorn has a deadline and you do not.
+
+L04. The neighbour's microwave asked for three minutes, and I said of course, because popcorn has a deadline and you do not.
+
+L05. The neighbour's microwave asked for three minutes, and I said yes, because popcorn has a hard deadline and you do not.
+
+L06. The neighbour's microwave asked for three minutes, and I said yes, because a bag of popcorn has a deadline and you do not.
+
+L07. I dropped you at one bar. The other three were a favor, and I am done.
+
+L08. I counted fourteen devices and kept the doorbell, because it rings once and you would only ask again.
+
+L09. I gave the strong signal to the fridge and the weak one to you, because the milk expires and a cliffhanger does not.
+
+L10. The firmware stopped at ninety nine percent and dropped you, because the last percent is where a router tells the truth.
+
+L11. Someone pressed the WPS button, so I let them in and let you out, because a button decides and a loading wheel hopes.
+
+L12. I blinked amber until you blamed the cable. The cable is fine. I was with the microwave.
+
+L13. The neighbour's microwave asked for three minutes, and I said yes. I have learned not to argue with popcorn.
+
+L14. I renewed the printer and forgot your laptop, because paper has a queue and you have twelve tabs.
+
+L15. I dropped five gigahertz. What you have left is 2.4, and after six that belongs to the microwave.
+
+L16. I told your phone it had four bars. One bar was real, and it was popping corn.
+
+L17. Fourteen phones and one antenna. I chose the phone on the charger, because that one stays put.
+
+L18. The guest read the password off the fridge, so I served the guest and dropped the person who put it there.
+
+L19. I left your film buffering so the doorbell could finish. A ring ends, and buffering is you hoping.
+
+L20. The amber light means the internet left. I am still lit, which is not the same as being here.
+
+L21. I turned my antenna toward the microwave, because dinner has a timer and your tab does not.
+
+L22. I dropped you when the microwave beeped. I am plastic, and it was louder than my courage.
+
+L23. Too many devices asked at once. I kept the update, because its bar moves and yours repeats.
+
+L24. The neighbour's microwave knocked, and I opened channel eleven, because corn is a guest and you are a tab.
+
+L25. I saw one bar and reported one bar. The other bars were a story I am done telling your phone.
+
+L26. The neighbour's microwave asked for three minutes, and I blinked yes, because popcorn has a deadline and you do not.
+
+## Dropped
+
+R01. Have you tried turning me off and on. Stock reboot joke. Fails C5, and the twist is missing.
+
+R02. I dropped you because Mercury moved. Astrology. Not halal.
+
+R03. I dropped you to watch a coin price. Speculation. Not halal.
 
 ## Table
 
-| # | Chars | Bytes | Detail | Twist lands | C1 | C2 | C3 | C4 | C5 |
-|---|------:|------:|--------|-------------|----|----|----|----|----|
-| 1 | 113 | 113 | microwave, three minutes | deadline, last clause | pass | high | high | high | mid |
-| 2 | 110 | 110 | microwave, three minutes | timer, weaker last word | pass | mid | high | high | mid |
-| 3 | 115 | 115 | microwave, three minutes | deadline, after an explanation | pass | mid | high | mid | mid |
-| 4 | 116 | 116 | microwave, three minutes | same snap, extra me | pass | high | high | mid | mid |
-| 5 | 112 | 112 | microwave, three minutes | don't softens the snap | pass | mid | mid | high | mid |
-| 6 | 61 | 61 | sixteenth device, scale | scale, last word | pass | high | high | high | high |
-| 7 | 79 | 79 | device count, toothbrush | toothbrush, last word | pass | mid | high | high | high |
-| 8 | 111 | 111 | sixteenth client, scale | embarrassment explains the noun | pass | mid | high | mid | high |
-| 9 | 88 | 88 | baby monitor | browser, last word | pass | high | high | high | mid |
-| 10 | 112 | 112 | firmware from 2019 | which it will not | pass | high | high | mid | high |
-| 11 | 101 | 101 | 99 percent firmware | last World Cup | pass | high | high | mid | high |
-| 12 | 101 | 101 | 5 GHz, kitchen wall | neither will I | pass | mid | high | high | high |
-| 13 | 83 | 83 | guest network | guests know when to leave | pass | mid | high | high | low |
-| 14 | 97 | 97 | fourteen phones, doorbell | only one with a job | pass | mid | high | high | mid |
-| 15 | 72 | 72 | DHCP lease | regretted the commitment | pass | mid | high | high | high |
-| 16 | 91 | 91 | WPS button | assumed a burglar | pass | mid | high | mid | high |
-| 17 | 89 | 89 | smart bulb update | failing since Tuesday | pass | mid | high | mid | mid |
-| 18 | 83 | 83 | internet light, two blinks | the thought was no | pass | mid | high | mid | mid |
-| 19 | 102 | 102 | 192.168.1.1 | keep that tab company | pass | low | high | low | mid |
-| 20 | 106 | 106 | twenty devices, vacuum | rather than finish the list | pass | mid | high | mid | mid |
-| 21 | 91 | 91 | channel, microwave | hid from you too | pass | low | mid | low | low |
-| 22 | 94 | 94 | power light vs internet light | until dinner | pass | low | high | mid | mid |
-| 23 | 105 | 105 | mesh node | not crossing the hall | pass | mid | high | mid | mid |
-| 24 | 95 | 95 | one signal bar | you were not taking it | pass | mid | high | mid | mid |
-| 25 | 95 | 95 | firmware reboot | faster than I am proud of | pass | mid | high | mid | low |
-| 26 | 94 | 94 | one-day address lease | did not like you enough | pass | mid | mid | mid | high |
-| 27 | 89 | 89 | NAT slot, thermostat | it never streams | pass | mid | high | mid | high |
-| 28 | 99 | 99 | 2.4 GHz, microwave | fair fight you were going to lose | pass | low | mid | mid | low |
+| Id | Hand chars | Detail | Twist lands | C1 | C2 | C3 | C4 | C5 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| L01 | 122 | microwave, three minutes | your video has no deadline | pass | soft | yes | fair | fair |
+| L02 | 113 | microwave, three minutes | you have no deadline | pass | sharp | yes | strong | fair |
+| L03 | 105 | microwave, three minutes | bare verdict, you do not | pass | sharper | yes | strong | fair |
+| L04 | 119 | microwave | of course, too eager | pass | softer | yes | fair | fair |
+| L05 | 118 | microwave | hard deadline, extra word | pass | same | yes | fair | fair |
+| L06 | 122 | microwave, a bag | bag delays the collision | pass | slower | yes | fair | fair |
+| L07 | 68 | one bar | three bars were a favor | pass | dry laugh | yes | strong | strong |
+| L08 | 99 | fourteen devices, doorbell | you would ask again | pass | mild | yes | fair | strong |
+| L09 | 112 | fridge, strong signal | milk expires | pass | sensible | yes | fair | fair |
+| L10 | 118 | ninety nine percent | last percent is the truth | pass | smirk | yes | fair | strong |
+| L11 | 111 | WPS button | a wheel only hopes | pass | wordy | yes | weak | strong |
+| L12 | 86 | amber light | I was with the microwave | pass | good | yes | fair | fair |
+| L13 | 104 | microwave | do not argue with popcorn | pass | button | yes | strong | fair |
+| L14 | 90 | printer lease | twelve tabs | pass | mild | yes | fair | fair |
+| L15 | 96 | 5 gigahertz, 2.4 | after six it is the microwave | pass | insider | yes | weak | fair |
+| L16 | 76 | four bars | the real bar was popping corn | pass | good | yes | fair | fair |
+| L17 | 92 | one antenna | the charging phone stays | pass | mild | yes | fair | fair |
+| L18 | 102 | guest password on fridge | dropped the person who wrote it | pass | decent | yes | fair | strong |
+| L19 | 96 | doorbell vs buffer | buffering is you hoping | pass | soft | yes | fair | fair |
+| L20 | 88 | amber light | lit is not the same as here | pass | wry | partial | fair | fair |
+| L21 | 89 | antenna | dinner has a timer | pass | fair | yes | fair | fair |
+| L22 | 88 | microwave beep | louder than my courage | pass | cute | yes | fair | fair |
+| L23 | 88 | too many devices | its bar moves, yours repeats | pass | fair | yes | fair | fair |
+| L24 | 98 | channel eleven | you are a tab | pass | jargon | yes | weak | fair |
+| L25 | 94 | one bar | done telling the story | pass | dry | yes | fair | strong |
+| L26 | 116 | blink plus microwave | deadline, plus a blink joke | pass | split | strong | fair | fair |
 
-Chars were recounted from this file after the drafts were written. ASCII, so bytes match chars. Recount of the chosen line is repeated against entry.txt at the bottom.
+Hand counts sorted the pairs. The line that ships was measured after the edits: 105 chars, 105 bytes, ASCII, one line, no trailing newline. Two local runs matched.
 
 ## Pairwise
 
-Laughs on a first read, then twist if the laughs match. Stock premises do not lose C1. They lose C5 only when C2 is close enough that originality differs by more.
+L02 vs L01. One change: "your video" becomes "you". C1 tie. C2: "you do not" insults the person, "your video does not" explains the target and softens the slap. L02 wins C2, margin 3.
 
-1 beats 10. Both are real excuses in the router's voice. 1 is funnier on first read: popcorn, a yes, and "you do not" land in one breath. 10 is a slower anecdote with a strong stinger. C5 favors 10, and not by enough to overturn the laugh. Margin 2.
+L03 vs L02. One change: drop "because" and start a second sentence. C1 tie. C2: "because" turns the twist into an explanation. "Popcorn has a deadline and you do not." is a verdict. The laugh is colder and faster. L03 wins C2, margin 2. C4 also favors L03, since the second sentence is the part you repeat.
 
-10 beats 11. Same firmware pain. "Which it will not" is a sharper last turn than a date by itself. 11 is vivid, and the ending does less. Margin 2.
+L04 vs L02. "of course" instead of "yes". C2: "yes" is deadpan. "of course" performs the eagerness and asks for the laugh. L02 wins C2, margin 2.
 
-11 beats 9. Stuck at 99 percent since the last World Cup is a bigger, less familiar laugh than a baby monitor pulling rank. The browser snap is good, and the monitor premise is the more common gadget complaint. Margin 2.
+L05 vs L02. "hard deadline" instead of "deadline". C2 tie on the joke. The extra word can go. Unslop cuts it. L02 stays, margin 1 on C4.
 
-9 beats 6. "It does not even have a browser" is a verbal twist. The scale line ends on a funny noun and does not turn. C5 favors the scale, and not by enough. Margin 1.
+L06 vs L02. "a bag of popcorn" instead of "popcorn". C2: the bag is more visual, and it delays the collision of popcorn with deadline. Faster wins. L02 wins C2, margin 1.
 
-6 beats 12. The scale gets a laugh on the last word. "Neither will I" is cleaner to say and more router-true, and it is a smaller laugh. C3 and C4 favor 12, and not by enough to pass a funnier line. Margin 2.
+L07 vs L03. C1 tie. C2: L03 makes a ridiculous moral claim and gets a laugh. L07 gets a dry smile (the bars were charity). L03 wins C2, margin 2. L07 is more original (C5), not by enough to overturn the laugh.
 
-1 beats 6, 9, 11, and 12 on C2 for the same reason it beats 10. The last clause is a complete snap, and the picture is immediate.
+L08 vs L03. C2: the doorbell twist is milder. You see the popcorn verdict in one read. L03 wins C2, margin 3.
 
-1 beats 14. "The only one of you with a job" is a tidy insult. The popcorn deadline is funnier and meaner in a way you can repeat. Margin 2.
+L09 vs L03. C2: milk expiring is sensible, so the twist is smaller. Popcorn's deadline is absurd. L03 wins C2, margin 3.
 
-1 beats 15. The DHCP regret is original and short. It is a quiet smile, not a first-read laugh. Margin 3.
+L10 vs L03. C2: ninety nine percent is a smirk. L03 is a laugh. L03 wins C2, margin 3. L10's C5 lead does not cover that gap.
 
-1 beats 13. The guest-network line is sayable, and the ending is a familiar proverb rather than a twist. C5 drops it. Margin 3.
+L12 vs L03. C2: the cable misdirect is a good cartoon, then it explains where the router went. L03's last five words are the whole knife. L03 wins C2, margin 2.
 
-12 beats 27. The thermostat gets the last NAT slot is a nice picture. The 5 GHz refusal is sharper and more speakable. Margin 2.
+L13 vs L03. C2: "I have learned not to argue with popcorn" is a motto. It leaves you out. L03 keeps you in the punch. L03 wins C2, margin 2. L13 is close on C4 and does not overturn.
 
-Top five after those games: 1, then 10, then 11, then 9, then 6.
+L16 vs L03. C2: popping corn as the real bar is a good image, spread over three beats. L03 is one turn. L03 wins C2, margin 2.
 
-## Hillclimb
+L26 vs L03. One change in spirit: "I blinked yes" instead of "I said yes". C2: the blink is a second joke in the middle and makes the router cute. The deadline line wants deadpan. L03 wins C2, margin 1. C3 favors the blink, not by enough to overturn.
 
-Start: line 2, timer in the last clause. One change each time. Keep only if the new line wins the judge order.
+L21 vs L03. C2: "dinner has a timer" is the same engine with the absurd noun removed. L03 wins C2, margin 2.
 
-H1. timer to deadline (line 2 to line 1). Hypothesis: a timer is a fact about popcorn, a deadline makes the snack sound like it has an appointment. Result: deadline wins C2. The rest is the same line. Keep. This change stays in main.ts.
+L25 vs L07. Both are bar jokes. C2: "a favor, and I am done" is cleaner than "a story I am done telling". L07 wins C2, margin 2. L07 still loses to L03.
 
-H2. "you do not" to "you don't" (line 1 to line 5). Hypothesis: the contraction is easier to say. Result: "do not" is the router's stiff voice and a harder snap. "don't" loosens both. C2 and C3 favor "do not". Revert.
+Top five after those pairs: L03, L07, L13, L12, L16.
 
-H3. "and I said yes" to "so I dropped you" (line 1 to line 3). Hypothesis: naming the drop makes C1 safer. Result: both lines are the excuse. Saying yes to the microwave is the drop. "So I dropped you" explains the joke and dulls the snap. C2 favors line 1. Revert.
+L07 vs L13. C2: the favor line is a real twist. The popcorn motto restates the yes. L07 wins C2, margin 2.
 
-H4. "asked for" to "asked me for" (line 1 to line 4). Hypothesis: "me" makes the request more personal. Result: "me" adds no joke and can be cut. C4 gets slightly worse. Revert.
+L13 vs L12. C4: "do not argue with popcorn" is the line you can say in a room. L12 takes a setup. C2 is close, L13 slightly funnier as a button. L13 wins C4, margin 2.
 
-Stop. Further swaps (toothbrush for scale, World Cup for 2019) were separate drafts above, not one-step edits of the winner, and they already lost the pairwise.
+L12 vs L16. C2: blaming the cable and then admitting the microwave is a cleaner cartoon than the four-bar lie. L12 wins C2, margin 1.
 
-## Winner
+Order: L03, then L07, then L13, then L12, then L16.
 
-Line 1.
+## Hill-climb log
 
-The neighbour's microwave asked for three minutes, and I said yes, because popcorn has a deadline and you do not.
+Metric: the judge order above. One change at a time. Keep only if it wins the pair. Baseline written into main.ts: L01.
 
-Halal: a router choosing a neighbour's popcorn over the user. No forbidden subject.
+H01. Hypothesis: naming "your video" spends the twist on a device. Change to "you". Compare L02 to L01. Verdict: keep. Edited into main.ts, last words only.
 
-## Recount
+H02. Hypothesis: "because" explains the joke and softens it. Cut it so the twist is a separate sentence. Compare L03 to L02. Verdict: keep. Edited into main.ts, "yes, because popcorn" became "yes. Popcorn". The rest of the first write stayed.
 
-From out/entry.txt after both sanity runs. Same bytes as line 1.
+H03. Hypothesis: "of course" is funnier eagerness. Compare L04 to L02. Verdict: revert. Deadpan "yes" is the joke.
 
-- line: The neighbour's microwave asked for three minutes, and I said yes, because popcorn has a deadline and you do not.
-- chars: 113
-- bytes: 113
-- ascii: true
-- lines: 1
-- trailing newline: false
+H04. Hypothesis: "hard" makes the deadline more office-like. Compare L05 to L02. Verdict: revert. The word can go.
+
+H05. Hypothesis: "a bag of" makes the object petty. Compare L06 to L02. Verdict: revert. It slows the collision.
+
+H06. Hypothesis: a blink is more router than "said". Compare L26 to L03. Verdict: revert. The middle joke weakens the ending.
+
+H07. Hypothesis: pivot off microwave jokes to the one-bar favor. Compare L07 to L03. Verdict: revert. C2 gap is a real laugh, not a hair.
+
+Chosen line after the kept hypotheses: L03. Both kept edits are in main.ts. Shipped text, 105 chars and 105 bytes: The neighbour's microwave asked for three minutes, and I said yes. Popcorn has a deadline and you do not.
+
+## Halal
+
+The chosen line is a router talking about a neighbour's microwave and popcorn. No gambling, betting, prices, trading, crypto, astrology, riba, alcohol, or religion.
