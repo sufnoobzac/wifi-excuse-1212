@@ -1,7 +1,8 @@
-import fs from "node:fs";
-import path from "node:path";
+const fs = require("fs");
+const path = require("path");
 
-const ENTRY_LINE = "The neighbour's microwave asked for three minutes, and I said yes. Popcorn has a deadline, and you do not.";
-const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
-fs.mkdirSync(outputDir, { recursive: true });
-fs.writeFileSync(path.join(outputDir, "entry.txt"), ENTRY_LINE, { encoding: "utf8" });
+const ENTRY_LINE = "The baby monitor took channel 11, and you can complain, so I dropped you.";
+
+const dir = process.env.MAKEFUN_OUTPUT_DIR || "out";
+fs.mkdirSync(dir, { recursive: true });
+fs.writeFileSync(path.join(dir, "entry.txt"), ENTRY_LINE, "utf8");
